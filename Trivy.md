@@ -23,3 +23,11 @@ Trivy is an open-source security scanner developed by Aqua Security that helps i
 ## Scan a Local Directory for Vulnerabilities
 
 `trivy fs /path/to/project`
+
+## Scan a Kubernetes Cluster
+`trivy k8s cluster`
+
+## Scan an Infrastructure-as-Code (IaC) File
+`trivy config /path/to/docker-compose.yml`
+
+
