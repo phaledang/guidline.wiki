@@ -20,8 +20,24 @@ age = 31; // ❌ Error: Assignment to constant variable.
 
 ### template literals
 ```
+const user = "Alice";
+const message = `Hello, ${user}! Welcome to ES6.`;
+console.log(message); // Output: Hello, Alice! Welcome to ES6.
+
 ```
 ## ✅ Arrow functions & default parameters
+```
+// Regular function
+function greet(name) {
+  return `Hello, ${name}`;
+}
+
+// Arrow function
+const greetArrow = (name) => `Hello, ${name}`;
+
+console.log(greetArrow("Alice")); // Output: Hello, Alice
+
+```
 
 ## ✅ Destructuring objects & arrays
 
