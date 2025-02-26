@@ -23,9 +23,9 @@ Could you ?$select=Description to get only Description field
 * Import the postman file and env
 * Replace the token value in the environment
 * Login to https://developer.microsoft.com/en-us/graph/graph-explorer
-* Try a sharepoint api sample
-* Click acess token to copy the token
-
+* Try a SharePoint api sample
+* Click access token to copy the token
+<img src="https://github.com/user-attachments/assets/3b223f33-51ab-4fbd-af44-db3dcd6af9c9" width="480">
 
 
 
