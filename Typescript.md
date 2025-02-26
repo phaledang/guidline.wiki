@@ -15,7 +15,7 @@ name = "Bob"; // ✅ Allowed
 
 const age = 30;
 age = 31; // ❌ Error: Assignment to constant variable.
-
+```
 ```
 
 ### template literals
