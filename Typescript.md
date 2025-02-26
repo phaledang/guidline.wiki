@@ -114,4 +114,32 @@ console.log(PI); // Output: 3.14
 console.log(square(4)); // Output: 16
 
 ```
+### Importing with Aliases
+```javascript
+import { PI as piValue, square as calculateSquare } from "./math.js";
+
+console.log(piValue); // Output: 3.14
+console.log(calculateSquare(5)); // Output: 25
+
+```
+### Export All (export *)
+
+```javascript
+export * from "./math.js";
+
+```
+### Default Export (Single)
+Default exports do not require {} while importing.
+```javascript
+// math.js
+const multiply = (a, b) => a * b;
+export default multiply;
+
+// import
+import multiply from "./math.js";
+
+```
+
+```javascript
+```
 ## ✅ Async/Await & Promises
