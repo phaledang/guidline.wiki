@@ -16,7 +16,7 @@ name = "Bob"; // ✅ Allowed
 const age = 30;
 age = 31; // ❌ Error: Assignment to constant variable.
 ```
-```
+
 
 ### template literals
 ```javascript
@@ -40,7 +40,7 @@ console.log(greetArrow("Alice")); // Output: Hello, Alice
 
 ```
 ### default parameters
-```
+```javascript
 const sayHello = (name = "Guest") => `Hello, ${name}`;
 console.log(sayHello()); // Output: Hello, Guest
 console.log(sayHello("Alice")); // Output: Hello, Alice
@@ -83,9 +83,9 @@ const obj2 = { ...obj1, city: "New York" };
 
 console.log(obj2); // Output: { name: "Alice", age: 25, city: "New York" }
 
-```javascript
-### Rest Operator (...)
 ```
+### Rest Operator (...)
+```javascript
 const sum = (a, b, ...rest) => {
   console.log(rest); // Output: Remaining numbers as an array
   return a + b + rest.reduce((acc, num) => acc + num, 0);
