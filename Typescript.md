@@ -47,7 +47,15 @@ console.log(sayHello("Alice")); // Output: Hello, Alice
 
 ```
 ## ✅ Destructuring objects & arrays
+### Object Destructuring
+```
+const person = { name: "Alice", age: 25, city: "New York" };
+const { name, age } = person;
 
+console.log(name); // Output: Alice
+console.log(age);  // Output: 25
+
+```
 ## ✅ Spread & rest operators
 
 ## ✅ ES6 modules (import/export)
