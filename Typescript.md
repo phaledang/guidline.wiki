@@ -84,6 +84,16 @@ const obj2 = { ...obj1, city: "New York" };
 console.log(obj2); // Output: { name: "Alice", age: 25, city: "New York" }
 
 ```
+### Rest Operator (...)
+```
+const sum = (a, b, ...rest) => {
+  console.log(rest); // Output: Remaining numbers as an array
+  return a + b + rest.reduce((acc, num) => acc + num, 0);
+};
+
+console.log(sum(1, 2, 3, 4, 5)); // Output: 15
+
+```
 ## ✅ ES6 modules (import/export)
 
 ## ✅ Async/Await & Promises
