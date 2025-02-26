@@ -26,6 +26,7 @@ console.log(message); // Output: Hello, Alice! Welcome to ES6.
 
 ```
 ## ✅ Arrow functions & default parameters
+### Arrow functions
 ```
 // Regular function
 function greet(name) {
@@ -38,7 +39,13 @@ const greetArrow = (name) => `Hello, ${name}`;
 console.log(greetArrow("Alice")); // Output: Hello, Alice
 
 ```
+### default parameters
+```
+const sayHello = (name = "Guest") => `Hello, ${name}`;
+console.log(sayHello()); // Output: Hello, Guest
+console.log(sayHello("Alice")); // Output: Hello, Alice
 
+```
 ## ✅ Destructuring objects & arrays
 
 ## ✅ Spread & rest operators
