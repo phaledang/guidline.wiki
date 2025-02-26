@@ -105,6 +105,13 @@ Default export (exports a single item)
 export const PI = 3.14; //PI is a constant with the value 3.14.
 export const square = (x) => x * x; //square is a function that takes x and returns x * x.
 ```
+### Import Named Exports
 
+```javascript
+import { PI, square } from "./math.js"; // Importing the exact names
 
+console.log(PI); // Output: 3.14
+console.log(square(4)); // Output: 16
+
+```
 ## ✅ Async/Await & Promises
