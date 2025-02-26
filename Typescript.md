@@ -56,6 +56,15 @@ console.log(name); // Output: Alice
 console.log(age);  // Output: 25
 
 ```
+### Array Destructuring
+```
+const numbers = [1, 2, 3];
+const [first, second] = numbers;
+
+console.log(first);  // Output: 1
+console.log(second); // Output: 2
+
+```
 ## ✅ Spread & rest operators
 
 ## ✅ ES6 modules (import/export)
