@@ -9,7 +9,7 @@
 
 ## ✅ let, const, template literals
 ### let, const
-```
+```javascript
 let name = "Alice";
 name = "Bob"; // ✅ Allowed
 
@@ -19,7 +19,7 @@ age = 31; // ❌ Error: Assignment to constant variable.
 ```
 
 ### template literals
-```
+```javascript
 const user = "Alice";
 const message = `Hello, ${user}! Welcome to ES6.`;
 console.log(message); // Output: Hello, Alice! Welcome to ES6.
@@ -27,7 +27,7 @@ console.log(message); // Output: Hello, Alice! Welcome to ES6.
 ```
 ## ✅ Arrow functions & default parameters
 ### Arrow functions
-```
+```javascript
 // Regular function
 function greet(name) {
   return `Hello, ${name}`;
@@ -48,7 +48,7 @@ console.log(sayHello("Alice")); // Output: Hello, Alice
 ```
 ## ✅ Destructuring objects & arrays
 ### Object Destructuring
-```
+```javascript
 const person = { name: "Alice", age: 25, city: "New York" };
 const { name, age } = person;
 
@@ -58,7 +58,7 @@ console.log(age);  // Output: 25
 ```
 ### Array Destructuring
 Extract values from arrays.
-```
+```javascript
 const numbers = [1, 2, 3];
 const [first, second] = numbers;
 
@@ -72,7 +72,7 @@ console.log(third); // Output: 3
 ## ✅ Spread & rest operators
 ### Spread Operator (...)
 Used for copying or expanding arrays/objects.
-```
+```javascript
 const arr1 = [1, 2, 3];
 const arr2 = [...arr1, 4, 5];
 
@@ -83,7 +83,7 @@ const obj2 = { ...obj1, city: "New York" };
 
 console.log(obj2); // Output: { name: "Alice", age: 25, city: "New York" }
 
-```
+```javascript
 ### Rest Operator (...)
 ```
 const sum = (a, b, ...rest) => {
