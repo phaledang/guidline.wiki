@@ -8,6 +8,7 @@
 
 
 ## ✅ let, const, template literals
+### let, const
 ```
 let name = "Alice";
 name = "Bob"; // ✅ Allowed
@@ -15,6 +16,10 @@ name = "Bob"; // ✅ Allowed
 const age = 30;
 age = 31; // ❌ Error: Assignment to constant variable.
 
+```
+
+### template literals
+```
 ```
 ## ✅ Arrow functions & default parameters
 
