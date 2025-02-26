@@ -100,4 +100,11 @@ There are two types of exports:
 Named exports (can export multiple items)
 Default export (exports a single item)
 
+### Named Exports (Multiple Exports)
+```
+export const PI = 3.14; //PI is a constant with the value 3.14.
+export const square = (x) => x * x; //square is a function that takes x and returns x * x.
+
+```
+
 ## ✅ Async/Await & Promises
