@@ -95,5 +95,9 @@ console.log(sum(1, 2, 3, 4, 5)); // Output: 15
 
 ```
 ## ✅ ES6 modules (import/export)
+export is used to share functions, variables, or classes from one file so that they can be used in another file.
+There are two types of exports:
+Named exports (can export multiple items)
+Default export (exports a single item)
 
 ## ✅ Async/Await & Promises
