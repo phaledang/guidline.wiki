@@ -57,12 +57,16 @@ console.log(age);  // Output: 25
 
 ```
 ### Array Destructuring
+Extract values from arrays.
 ```
 const numbers = [1, 2, 3];
 const [first, second] = numbers;
 
 console.log(first);  // Output: 1
 console.log(second); // Output: 2
+
+const [, , third] = numbers;
+console.log(third); // Output: 3
 
 ```
 ## ✅ Spread & rest operators
